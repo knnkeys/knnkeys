@@ -1,6 +1,5 @@
-<p align="center">
-  <a href="README.en.md"><img src="assets/toggle-tr.svg" alt="Switch to English" width="220"></a>
-</p>
+<details name="dil" open>
+<summary><img src="assets/dil-tr.svg" alt="Türkçe" height="44"></summary>
 
 # Merhaba, ben Kenan 👋
 
@@ -34,3 +33,43 @@ yapay zeka araçlarını gerçek işlerde kullanmayı seviyorum.
 
 ### 📫 İletişim
 📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
+
+</details>
+
+<details name="dil">
+<summary><img src="assets/dil-en.svg" alt="English" height="44"></summary>
+
+# Hi, I'm Kenan 👋
+
+I'm an electronics repair technician based in Balıkesir, Türkiye. I've spent years working
+on phones, computers and circuit boards, and I'm now combining that hardware experience
+with software to move into **automation and systems administration (DevOps)**.
+
+I enjoy writing tools that automate repetitive work, tinkering with Linux systems and
+putting AI tools to use on real tasks.
+
+### 🔍 What I do
+- **Automation:** Handing manual work over to scripts and bots
+- **Linux:** Daily Debian + KDE Plasma user; I customized my desktop myself, from the
+  boot screens (GRUB, Plymouth, SDDM) to the panel
+- **AI tooling:** Connecting language models to my own tools via APIs
+- **Electronics:** Hardware fault diagnosis and repair, so I understand a system inside and out
+
+### 🛠️ Tech
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white)
+![KDE](https://img.shields.io/badge/KDE_Plasma-1D99F3?logo=kde&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+### 🎯 Currently
+- Building my skills in software and systems administration
+- Open to small automation and scripting jobs
+
+### 📫 Contact
+📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
+
+</details>
