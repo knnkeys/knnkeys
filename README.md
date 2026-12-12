@@ -1,21 +1,37 @@
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/🇹🇷_Türkçe-informational?style=for-the-badge" alt="Türkçe"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧_English-informational?style=for-the-badge" alt="English"></a>
+</p>
+
 # Merhaba, ben Kenan 👋
 
-Balıkesir'de elektronik tamircisiyim; donanımdan yazılıma geçiyorum.
-Otomasyon, Linux sistemleri ve yapay zeka araçlarıyla işleri kolaylaştıran
-araçlar yazıyorum.
+Balıkesir'de elektronik tamircisiyim. Yıllardır telefon, bilgisayar ve elektronik kartlarla
+uğraşıyorum; şimdi bu donanım tecrübesini yazılımla birleştirip **otomasyon ve sistem
+yönetimi (DevOps)** alanına geçiyorum.
 
-**English:** I'm an electronics repair technician from Balıkesir, Türkiye,
-moving into software. I build automation tools, work on Linux systems and
-use AI tooling to get real work done.
+Tekrarlayan işleri otomatikleştiren araçlar yazmayı, Linux sistemlerini kurcalamayı ve
+yapay zeka araçlarını gerçek işlerde kullanmayı seviyorum.
 
-### İlgi alanları / Interests
-- Otomasyon ve betikler / Automation & scripting
-- Linux, masaüstü ve sunucu / Linux, desktop & server
-- Yapay zeka araçları / AI tooling
-- Elektronik ve donanım arıza teşhisi / Electronics & hardware diagnostics
+### 🔍 Neler yapıyorum
+- **Otomasyon:** Elle yapılan işleri betiklere ve botlara devretmek
+- **Linux:** Günlük olarak Debian + KDE Plasma kullanıyorum; masaüstümü açılış ekranından
+  (GRUB, Plymouth, SDDM) panele kadar kendim özelleştirdim
+- **Yapay zeka araçları:** Dil modellerini API ile kendi araçlarıma bağlamak
+- **Elektronik:** Donanım arıza teşhisi ve tamir, yani bir sistemin hem içini hem dışını bilmek
 
-### Kullandıklarım / Tech
-Python · JavaScript (Node.js) · Bash · Linux (Debian, KDE Plasma) · QML · Git
+### 🛠️ Kullandıklarım
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white)
+![KDE](https://img.shields.io/badge/KDE_Plasma-1D99F3?logo=kde&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-### İletişim / Contact
-📧 ozankenan8589@gmail.com
+### 🎯 Şu an
+- Yazılım ve sistem yönetimi tarafında kendimi geliştiriyorum
+- Küçük otomasyon ve betik işlerine açığım
+
+### 📫 İletişim
+📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
