@@ -23,6 +23,10 @@ yapay zeka araçlarını gerçek işlerde kullanmayı seviyorum.
 - 🖥️ **Uzaktan yönetim:** Eski bilgisayarları SSH ile uzaktan yönetilen küçük sunuculara çevirmek
 - 👁️ **Görüntü işleme:** Lise yıllarında OpenCV ile yüz tanıma
 
+### 📌 Öne çıkan proje
+**[osm-business-finder](https://github.com/knnkeys/osm-business-finder)**: OpenStreetMap'ten işletmeleri bulup filtreleyen ve Excel, CSV, JSON gibi biçimlerde dışa aktaran araç. Tarayıcıda, komut satırında ya da Python kütüphanesi olarak çalışıyor; GitHub Actions ile otomatik test ediliyor.
+🌐 Kurulumsuz dene: [knnkeys.github.io/osm-business-finder](https://knnkeys.github.io/osm-business-finder/)
+
 ### 🛠️ Kullandıklarım
 **Diller**
 
@@ -92,6 +96,10 @@ putting AI tools to use on real tasks.
 - 🎮 **Game bots:** Autonomous game bots written in Node.js
 - 🖥️ **Remote management:** Turning old computers into small servers managed over SSH
 - 👁️ **Computer vision:** Face recognition with OpenCV, back in high school
+
+### 📌 Featured project
+**[osm-business-finder](https://github.com/knnkeys/osm-business-finder)**: Find and filter businesses from OpenStreetMap and export them to Excel, CSV, JSON and more. Runs in the browser, on the command line or as a Python library; tested automatically with GitHub Actions.
+🌐 Try it without installing: [knnkeys.github.io/osm-business-finder](https://knnkeys.github.io/osm-business-finder/)
 
 ### 🛠️ Tech
 **Languages**
