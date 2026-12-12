@@ -1,6 +1,5 @@
 <p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/🇹🇷_Türkçe-informational?style=for-the-badge" alt="Türkçe"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧_English-informational?style=for-the-badge" alt="English"></a>
+  <a href="README.md"><img src="assets/toggle-en.svg" alt="Türkçeye geç" width="220"></a>
 </p>
 
 # Hi, I'm Kenan 👋
