@@ -64,7 +64,7 @@ değiştir. Yazılımda da aynı yöntemi kullanıyorum: logu oku, hatayı tekra
 - Küçük otomasyon ve betik işlerine açığım
 
 ### 📫 İletişim
-📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
+📧 ozankenan8589@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kenan-ozan-a1809b456/) · 📍 Balıkesir, Türkiye
 
 ---
 
@@ -135,4 +135,4 @@ fix it in small steps.
 - Open to small automation and scripting jobs
 
 ### 📫 Contact
-📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
+📧 ozankenan8589@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kenan-ozan-a1809b456/) · 📍 Balıkesir, Türkiye
