@@ -9,6 +9,6 @@
   </defs>
   <rect x="2" y="4" width="216" height="48" rx="24" fill="url(#r)" stroke="#484f58" stroke-width="2"/>
   <rect x="6" y="8" width="104" height="40" rx="20" fill="#1f6feb" filter="url(#s)"/>
-  <text x="58" y="34" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">🇹🇷 Türkçe</text>
-  <text x="162" y="34" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#8b949e">🇬🇧 English</text>
+  <text x="58" y="34" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Türkçe</text>
+  <text x="162" y="34" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#8b949e">English</text>
 </svg>
