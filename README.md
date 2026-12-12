@@ -1,6 +1,3 @@
-<details name="dil" open>
-<summary><img src="assets/dil-tr.svg" alt="Türkçe" height="44"></summary>
-
 # Merhaba, ben Kenan 👋
 
 Balıkesir'de elektronik tamircisiyim. Yıllardır telefon, bilgisayar ve elektronik kartlarla
@@ -34,10 +31,7 @@ yapay zeka araçlarını gerçek işlerde kullanmayı seviyorum.
 ### 📫 İletişim
 📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
 
-</details>
-
-<details name="dil">
-<summary><img src="assets/dil-en.svg" alt="English" height="44"></summary>
+---
 
 # Hi, I'm Kenan 👋
 
@@ -71,5 +65,3 @@ putting AI tools to use on real tasks.
 
 ### 📫 Contact
 📧 ozankenan8589@gmail.com · 📍 Balıkesir, Türkiye
-
-</details>
