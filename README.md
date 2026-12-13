@@ -70,6 +70,8 @@ değiştir. Yazılımda da aynı yöntemi kullanıyorum: logu oku, hatayı tekra
 ### 📫 İletişim
 📧 ozankenan8589@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kenan-ozan-a1809b456/) · 📍 Balıkesir, Türkiye
 
+☕ Destek ol: [Patreon](https://www.patreon.com/knnkeys)
+
 ---
 
 # Hi, I'm Kenan 👋
@@ -144,3 +146,5 @@ fix it in small steps.
 
 ### 📫 Contact
 📧 ozankenan8589@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/kenan-ozan-a1809b456/) · 📍 Balıkesir, Türkiye
+
+☕ Support me: [Patreon](https://www.patreon.com/knnkeys)
